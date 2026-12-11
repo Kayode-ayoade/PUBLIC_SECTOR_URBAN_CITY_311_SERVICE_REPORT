@@ -1,3 +1,14 @@
 .env
 environ
 data
+airflow_settings.yml
+__pycache__
+plugins
+credentials.sh
+test
+.terraform
+*.hcl
+credentials.txt
+*.tfstate
+*.backup
+*.tfvars
